@@ -1,0 +1,815 @@
+html{
+    scroll-behavior:smooth;
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#0d3b1e;
+    color:white;
+}
+nav{
+    background: #0b1c12;
+    padding: 15px 30px;
+}
+
+header{
+    text-align:center;
+    background:#14532d;
+    padding:30px;
+}
+
+header h1{
+    font-size:40px;
+}
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.hero h2{
+    font-size:35px;
+}
+
+.hero p{
+    margin:20px 0;
+}
+
+button{
+    padding:12px 25px;
+    margin:10px;
+    border:none;
+    border-radius:8px;
+    background:#22c55e;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#16a34a;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    padding:40px;
+}
+
+.card{
+    background:#14532d;
+    width:250px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+}nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0a2c17;
+    padding:15px 40px;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#22c55e;
+}
+
+.hero{
+    background:url("football.jpg");
+    background-size:cover;
+    background-position:center;
+    padding:120px 20px;
+}
+
+.card{
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 20px #22c55e;
+}
+
+.matches{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.matches h2{
+    margin-bottom:30px;
+    font-size:35px;
+}
+
+.match-card{
+    background:#14532d;
+    width:320px;
+    margin:20px auto;
+    padding:25px;
+    border-radius:12px;
+    transition:0.4s;
+}
+
+.match-card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #22c55e;
+}
+
+.match-card h3{
+    margin-bottom:15px;
+}
+
+.match-card p{
+    margin-bottom:20px;
+}
+.news{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.news-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.news-card{
+    width:280px;
+    background:#14532d;
+    padding:20px;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.news-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 15px #22c55e;
+}
+.teams{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.team-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.team-card{
+    width:220px;
+    padding:20px;
+    background:#14532d;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.team-card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 15px #22c55e;
+}
+.contact{
+    text-align:center;
+    padding:60px 20px;
+}
+
+.contact form{
+    width:350px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+}
+
+.contact textarea{
+    height:120px;
+}
+footer{
+    background:#081c15;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+.social{
+    margin:20px 0;
+}
+
+.social a{
+    color:#22c55e;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.social a:hover{
+    color:white;
+}
+.search-box{
+    text-align:center;
+    margin:20px;
+}
+
+.search-box input{
+    width:250px;
+    padding:10px;
+    border-radius:8px;
+    border:none;
+}
+
+.search-box button{
+    padding:10px 20px;
+    margin-left:10px;
+}
+.schedule{
+    padding:60px 20px;
+    text-align:center;
+}
+
+table{
+    width:90%;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+th{
+    background:#22c55e;
+    color:white;
+    padding:15px;
+}
+
+td{
+    background:#14532d;
+    color:white;
+    padding:15px;
+    border:1px solid #22c55e;
+}
+
+tr:hover td{
+    background:#166534;
+}
+.standings{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.standings-table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+.standings-table th{
+    background:#22c55e;
+    color:white;
+    padding:15px;
+}
+
+.standings-table td{
+    background:#14532d;
+    color:white;
+    padding:15px;
+    border:1px solid #22c55e;
+}
+
+.standings-table tr:hover td{
+    background:#166534;
+}
+.gallery{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.gallery h2{
+    margin-bottom:30px;
+}
+
+.gallery-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.gallery-container img{
+    width:250px;
+    height:160px;
+    object-fit:cover;
+    border-radius:12px;
+    transition:0.4s;
+}
+
+.gallery-container img:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 20px #22c55e;
+}
+.stats{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.stats-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.stat-box{
+    width:180px;
+    padding:25px;
+    background:#14532d;
+    border-radius:12px;
+    transition:0.3s;
+}
+
+.stat-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #22c55e;
+}
+
+.stat-box h3{
+    color:#22c55e;
+    font-size:32px;
+}
+
+.stat-box p{
+    color:white;
+}
+.slider{
+    width:100%;
+    height:450px;
+    overflow:hidden;
+}
+
+.slider img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+    border-bottom:4px solid #22c55e;
+}
+.live-info{
+    text-align:center;
+    padding:40px 20px;
+    background:#14532d;
+}
+
+.live-info h2{
+    color:white;
+}
+
+#clock{
+    font-size:40px;
+    color:#22c55e;
+    margin:15px 0;
+}
+
+#date{
+    color:white;
+    font-size:22px;
+}
+#themeBtn{
+    padding:10px 18px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    background:#22c55e;
+    color:white;
+    font-weight:bold;
+    margin-left:15px;
+}
+
+.light-mode{
+    background:#f5f5f5;
+    color:black;
+}
+
+.light-mode header,
+.light-mode nav,
+.light-mode footer{
+    background:#d9d9d9;
+    color:black;
+}
+
+.light-mode .card,
+.light-mode .team-card,
+.light-mode .news-card,
+.light-mode .match-card,
+.light-mode .stat-box{
+    background:white;
+    color:black;
+    border:1px solid #22c55e;
+}
+.players{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.player-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.player-card{
+    width:220px;
+    background:#14532d;
+    border-radius:12px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.player-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #22c55e;
+}
+
+.player-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.player-card h3,
+.player-card p{
+    color:white;
+}
+.standings{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.standing-table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+}
+
+.standing-table th,
+.standing-table td{
+    border:1px solid #4ade80;
+    padding:15px;
+}
+
+.standing-table th{
+    background:#22c55e;
+    color:white;
+}
+
+.standing-table tr{
+    background:#14532d;
+    color:white;
+}
+
+.standing-table tr:hover{
+    background:#166534;
+}
+.highlights{
+    padding:60px 20px;
+    text-align:center;
+}
+
+.highlight-container{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.highlight-card{
+    width:300px;
+    background:#1f1f1f;
+    border-radius:10px;
+    overflow:hidden;
+    padding-bottom:15px;
+}
+
+.highlight-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.highlight-card h3{
+    margin:15px 0;
+}
+
+.highlight-card a{
+    color:#7CFC00;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.highlight-card a:hover{
+    color:white;
+}
+.live-api{
+    padding:60px 20px;
+    text-align:center;
+}
+
+#liveMatches{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.loading{
+    background:#1f1f1f;
+    color:white;
+    padding:20px;
+    border-radius:10px;
+    width:300px;
+}
+.newsletter{
+    padding:60px 20px;
+    text-align:center;
+    background:#14532d;
+}
+
+.newsletter input{
+    width:300px;
+    max-width:90%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    margin:10px;
+}
+
+.newsletter button{
+    padding:12px 25px;
+    background:#22c55e;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.newsletter button:hover{
+    background:#16a34a;
+}
+.match-card{
+    width:300px;
+    background:#14532d;
+    color:white;
+    padding:20px;
+    margin:20px auto;
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+.match-card button{
+    margin-top:10px;
+    padding:10px 20px;
+    background:#22c55e;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.match-card button:hover{
+    background:#16a34a;
+}
+/* ========== Responsive Design ========== */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .player-container,
+    .gallery-container,
+    .highlight-container,
+    .team-container,
+    .stats-container,
+    .news-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .player-card,
+    .team-card,
+    .news-card,
+    .highlight-card,
+    .stat-box {
+        width: 90%;
+    }
+
+    table {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin: 0;
+    padding: 15px 0;
+}
+
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+ul li a:hover{
+    color: #7CFC00;   /* Light Green */
+}
+#themeBtn{
+    padding:10px 15px;
+    margin-left:15px;
+    border:none;
+    border-radius:8px;
+    background:#4CAF50;
+    color:white;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+#themeBtn:hover{
+    background:#2e7d32;
+}
+
+.light-mode{
+    background:#f5f5f5;
+    color:#111;
+}
+.slider img{
+    width:100%;
+    height:450px;
+    object-fit:cover;
+}
+.live-info{
+    background:#1b4d2b;
+    width:300px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+}
+nav ul li a:hover{
+    color:#7CFC00;
+}
+#topBtn{
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: none;
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 12px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+#topBtn:hover{
+    background: #2e7d32;
+}
+
+footer{
+    background:#0b1c12;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:40px;
+}
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#7CFC00;
+}
+.search-box input{
+    padding:10px;
+    border-radius:8px;
+    border:none;
+    width:180px;
+}
+
+.search-box button{
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    background:#22c55e;
+    color:white;
+    cursor:pointer;
+}
+
+.search-box button:hover{
+    background:#16a34a;
+}
+button{
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+.card,
+.match-card,
+.news-card,
+.team-card,
+.player-card{
+    transition:0.3s;
+}
+
+.card:hover,
+.match-card:hover,
+.news-card:hover,
+.team-card:hover,
+.player-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+}
+header h1{
+    animation:zoomIn 1s ease;
+}
+
+@keyframes zoomIn{
+    from{
+        opacity:0;
+        transform:scale(0.7);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}

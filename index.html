@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Football Live Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+
+    <div class="logo">⚽ Football Live Hub</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#live">Live Scores</a></li>
+        <li><a href="#schedule">Schedule</a></li>
+        <li><a href="#teams">Teams</a></li>
+        <li><a href="#news">News</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+<button id="themeBtn" onclick="toggleTheme()">
+    🌙 Dark Mode
+</button>
+    <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search teams...">
+        <button onclick="searchTeam()">Search</button>
+    </div>
+
+</nav>
+   
+    <header id="Home">
+        <h1>⚽ Football Live Hub</h1>
+        <p>Live Scores • Fixtures • Football News</p>
+    </header>
+    <p id="favoriteTeam"></p>
+    <button onclick="clearFavorite()">Remove Favorite</button>
+    <section class="live-info">
+
+    <h2>🌍 Live Time</h2>
+
+    <h3 id="clock">00:00:00</h3>
+
+    <h3 id="date">Loading Date...</h3>
+
+</section>
+<section class="slider" id ="live">
+
+    <img id="slider" src="images/football1.jpg" alt="Football">
+
+</section>
+    <section class="hero">
+        <h2>Welcome to Football Live Hub</h2>
+
+        <p>
+            Follow live football scores, fixtures,
+            standings and the latest football news.
+        </p>
+
+        <button>Live Scores</button>
+        <button>Schedule</button>
+    </section>
+
+    <section class="matches">
+    <h2>Today's Matches</h2>
+    <div class="match-card">
+
+    <h3>🇧🇷 Brazil vs 🇦🇷 Argentina</h3>
+
+    <p>🏆 FIFA World Cup 2026</p>
+
+    <p>📅 15 July 2026</p>
+
+    <p>🕗 08:00 PM</p>
+
+    <button>🔴 Watch Live</button>
+
+</div>
+
+<div class="match-card">
+
+    <h3>🇫🇷 France vs 🇪🇸 Spain</h3>
+
+    <p>🏆 FIFA World Cup 2026</p>
+
+    <p>📅 16 July 2026</p>
+
+    <p>🕘 09:30 PM</p>
+
+    <button>🔴 Watch Live</button>
+
+</div>
+
+<div class="match-card">
+
+    <h3>🇵🇹 Portugal vs 🏴 England</h3>
+
+    <p>🏆 FIFA World Cup 2026</p>
+
+    <p>📅 17 July 2026</p>
+
+    <p>🕙 10:00 PM</p>
+
+    <button>🔴 Watch Live</button>
+    </section>
+    </div>
+   
+<section class="news" id = "news">
+<h2>Latest Football News</h2>
+<div class="news-container">
+   
+    <div class="news-card">
+    <h3>🏆 Round of 16 Begins</h3>
+    <p>
+        The FIFA World Cup 2026 has entered the Round of 16.
+        Teams including Brazil, Argentina, France, Portugal,
+        England and Spain have qualified for the knockout stage.
+    </p>
+    </div>
+
+    <div class="news-card">
+    <h3>🇦🇷 Argentina Advance</h3>
+    <p>
+        Argentina defeated Cape Verde after a hard-fought match
+        and secured their place in the Round of 16.
+    </p>
+   </div>
+
+    <div class="news-card">
+    <h3>🇵🇹 Portugal vs 🇪🇸 Spain</h3>
+    <p>
+        One of the biggest Round of 16 matches will be
+        Portugal vs Spain, with both teams aiming for a
+        place in the quarter-finals.
+    </p>
+    </div>
+    <div class="news-card">
+    <h3>⚽ Brazil Wins</h3>
+    <p>Brazil secured a comfortable victory and advanced to the next round.</p>
+</div>
+
+<div class="news-card">
+    <h3>🔥 Mbappé Shines</h3>
+    <p>Kylian Mbappé scored twice to help France earn an important win.</p>
+</div>
+
+<div class="news-card">
+    <h3>🏆 Final Coming Soon</h3>
+    <p>The World Cup final is approaching as the top teams prepare for the biggest match.</p>
+</div>
+</dlv>
+</section>
+
+<section class="teams" id = "teams">
+    <section class="schedule" id ="schedule">
+        <section class="standings">
+            <section class="gallery">
+                <section class="players">
+    <section>
+    <h2>Top Football Players</h2>
+    <div class="player-container">
+
+    <div class="player-card">
+        <img src="images/player1.jpg" alt="Messi">
+        <h3>Lionel Messi</h3>
+        <p>🇦🇷 Argentina</p>
+    </div>
+
+    <div class="player-card">
+        <img src="images/player2.jpg" alt="Ronaldo">
+        <h3>Cristiano Ronaldo</h3>
+        <p>🇵🇹 Portugal</p>
+    </div>
+
+    <div class="player-card">
+        <img src="images/player3.jpg" alt="Mbappe">
+        <h3>Kylian Mbappé</h3>
+        <p>🇫🇷 France</p>
+    </div>
+
+    <div class="player-card">
+        <img src="images/player4.jpg" alt="Vinicius">
+        <h3>Vinícius Jr.</h3>
+        <p>🇧🇷 Brazil</p>
+    </div>
+
+</div>
+
+</section>
+    <section class="standings">
+
+    <h2>World Cup Standings</h2>
+
+    <table class="standing-table">
+
+        <tr>
+            <th>Pos</th>
+            <th>Team</th>
+            <th>Pts</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>🇦🇷 Argentina</td>
+            <td>9</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>🇧🇷 Brazil</td>
+            <td>6</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>🇫🇷 France</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>🇵🇹 Portugal</td>
+            <td>0</td>
+        </tr>
+
+    </table>
+
+</section>
+
+
+                <section class="stats">
+
+    <h2>Football Statistics</h2>
+    <section class="highlights">
+
+    <h2>🎥 Latest Match Highlights</h2>
+
+    <div class="highlight-container">
+
+        <div class="highlight-card">
+            <img src="images/highlight1.jpg" alt="Highlight 1">
+            <h3>Brazil vs Argentina</h3>
+            <a href="https://www.youtube.com/" target="_blank">
+                ▶ Watch Highlights
+            </a>
+        </div>
+
+        <div class="highlight-card">
+            <img src="images/highlight2.jpg" alt="Highlight 2">
+            <h3>France vs Spain</h3>
+            <a href="https://www.youtube.com/" target="_blank">
+                ▶ Watch Highlights
+            </a>
+        </div>
+
+        <div class="highlight-card">
+            <img src="images/highlight3.jpg" alt="Highlight 3">
+            <h3>Portugal vs England</h3>
+            <a href="https://www.youtube.com/" target="_blank">
+                ▶ Watch Highlights
+            </a>
+        </div>
+
+    </div>
+
+</section>
+<section>
+
+    <div class="stats-container">
+
+        <div class="stat-box">
+            <h3>64</h3>
+            <p>Matches</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>32</h3>
+            <p>Teams</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>150+</h3>
+            <p>Goals</p>
+        </div>
+
+        <div class="stat-box">
+            <h3>1</h3>
+            <p>Champion</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+
+    <h2>Football Gallery</h2>
+
+    <div class="gallery-container">
+
+        <img src="images/football1.jpg" alt="Football">
+        <img src="images/football2.jpg" alt="Football">
+        <img src="images/football3.jpg" alt="Football">
+        <img src="images/football4.jpg" alt="Football">
+
+    </div>
+
+</section>
+
+        <section>
+    <h2>League Standings</h2>
+
+    <table class="standings-table">
+        <tr>
+            <th>Pos</th>
+            <th>Team</th>
+            <th>Pts</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>🇧🇷 Brazil</td>
+            <td>9</td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>🇦🇷 Argentina</td>
+            <td>6</td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>🇫🇷 France</td>
+            <td>3</td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>🇵🇹 Portugal</td>
+            <td>0</td>
+        </tr>
+    </table>
+
+</section>
+<section>
+    <h2>Upcoming Matches</h2>
+
+    <table>
+        <tr>
+            <th>Date</th>
+            <th>Match</th>
+            <th>Time</th>
+        </tr>
+
+        <tr>
+            <td>10 July</td>
+            <td>Brazil 🇧🇷 vs Spain 🇪🇸</td>
+            <td>08:00 PM</td>
+        </tr>
+
+        <tr>
+            <td>11 July</td>
+            <td>Argentina 🇦🇷 vs France 🇫🇷</td>
+            <td>09:30 PM</td>
+        </tr>
+
+        <tr>
+            <td>12 July</td>
+            <td>Portugal 🇵🇹 vs England 🏴</td>
+            <td>10:00 PM</td>
+        </tr>
+
+    </table>
+
+</section>
+<section>
+
+    <h2>Top National Teams</h2>
+
+    <div class="team-container">
+
+        <div class="team-card">
+            <h3>🇧🇷 Brazil</h3>
+            <p>5 World Cup Titles</p>
+            <button onclick="saveTeam('Brazil')">⭐ Favorite</button>
+        </div>
+
+        <div class="team-card">
+            <h3>🇦🇷 Argentina</h3>
+            <p>Current Champions</p>
+            <button onclick="saveTeam('Argentina')">⭐ Favorite</button>
+        </div>
+
+        <div class="team-card">
+            <h3>🇫🇷 France</h3>
+            <p>Strong European Team</p>
+            <button onclick="saveTeam('France')">⭐ Favorite</button>
+        </div>
+
+        <div class="team-card">
+            <h3>🇵🇹 Portugal</h3>
+            <p>Top International Team</p>
+            <button onclick="saveTeam('Portugal')">⭐ Favorite</button>
+        </div>
+
+    </div>
+
+</section>
+<section>
+    <div class="news-container">
+
+        <div class="news-card">
+            <h3>⚽ Transfer News</h3>
+            <p>Latest football transfer updates from top clubs.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>🏆 World Cup News</h3>
+            <p>Get the latest World Cup news and updates.</p>
+        </div>
+
+        <div class="news-card">
+            <h3>🔥 Match Highlights</h3>
+            <p>Watch match highlights after every game.</p>
+        </div>
+
+    </div>
+
+</section>
+
+        <section>
+    <div class="match-card">
+        <h3>Brazil 🇧🇷 vs Argentina 🇦🇷</h3>
+        <p>08:00 PM</p>
+        <button>Match Details</button>
+    </div>
+
+    <div class="match-card">
+        <h3>Spain 🇪🇸 vs France 🇫🇷</h3>
+        <p>10:30 PM</p>
+        <button>Match Details</button>
+    </div>
+
+</section>
+
+    <section class="cards">
+
+        <div class="card">
+            <h3>⚽ Live Scores</h3>
+            <p>See today's live football scores.</p>
+        </div>
+
+        <div class="card">
+            <h3>📅 Match Schedule</h3>
+            <p>Upcoming football matches.</p>
+        </div>
+
+        <div class="card">
+            <h3>🏆 Teams</h3>
+            <p>Explore all football teams.</p>
+        </div>
+
+    </section>
+
+<section class="live-api">
+
+    <h2>🔴 Live Football Matches</h2>
+
+    <div id="liveMatches">
+
+        <div class="loading">
+            Loading live matches...
+        </div>
+
+    </div>
+
+</section>
+<section class="newsletter">
+
+    <h2>📧 Subscribe for Football Updates</h2>
+
+    <p>Get the latest football news and match updates.</p>
+
+    <input type="email" id="email" placeholder="Enter your email">
+
+    <button onclick="subscribe()">Subscribe</button>
+
+</section>
+
+    <footer>
+
+    <h2>Football Live Hub</h2>
+
+    <p>Live Scores • Fixtures • Football News</p>
+
+    <div class="social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">YouTube</a>
+        <a href="#">X</a>
+    </div>
+
+    <p>© 2026 Football Live Hub. All Rights Reserved.</p>
+    <p>Made by Ajnas.k</p>
+
+</footer>
+
+<script src="script.js"></script>
+<button id="topBtn" onclick="topFunction()">⬆</button>
+</body>
+</html>
